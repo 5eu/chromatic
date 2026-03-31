@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'DM Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-display: 'Syne', sans-serif;
+  
+  --color-surface-50: #fafafa;
+  --color-surface-100: #f0f0f0;
+  --color-surface-200: #e4e4e4;
+  --color-surface-300: #d1d1d1;
+  --color-surface-400: #a0a0a0;
+  --color-surface-500: #717171;
+  --color-surface-600: #4a4a4a;
+  --color-surface-700: #2d2d2d;
+  --color-surface-800: #1a1a1a;
+  --color-surface-900: #0e0e0e;
+  --color-surface-950: #080808;
+  
+  --color-accent: #6366f1;
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+}
+
+@layer base {
+  html, body, #root {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: var(--color-surface-950);
+    color: var(--color-surface-200);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  button {
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-family: inherit;
+  }
+  
+  input {
+    font-family: inherit;
+    border: none;
+    outline: none;
+  }
+  
+  ::selection {
+    background: var(--color-accent);
+    color: white;
+  }
+  
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-surface-700) transparent;
+  }
+}
